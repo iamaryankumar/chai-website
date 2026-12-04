@@ -83,7 +83,7 @@
     width: 80px;
     height: 80px;
     border-radius: 50%;
-    font-size: 100px;
+    font-size: 80px;
 
     /* background-color: #F5C16C; */
 
@@ -164,6 +164,9 @@
     height: 250px;
     background-color: #FFFAF3;
     margin-right: 30px;
+    padding-top: 80px;
+    border-radius: 20px;
+    border: 5px solid #F5C16C;
 }
 
 .footer-section {
